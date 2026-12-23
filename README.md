@@ -60,8 +60,29 @@ Analyze the cleaned HR dataset using descriptive and inferential statistics to i
 - `statistical_summary.xlsx` – Excel workbook containing descriptive statistics, correlation results, department salary summaries, and inferential test results.
 - Statistical analysis report – Summary of statistical findings and HR insights.
 
-### Task 5: Dashboard Development
-(To be updated)
+### Task 5: Dashboard Development and Data Storytelling
+
+#### Objective
+Transform statistical findings into meaningful visualizations and an interactive HR dashboard to communicate workforce insights clearly.
+
+#### Tools Used
+- Power BI
+- Excel
+
+#### Tasks Performed
+- Imported and prepared the cleaned HR dataset in Power BI.
+- Created KPI cards displaying total employees, average salary, average age, and average tenure.
+- Developed charts for department-wise employee distribution and average salary.
+- Visualized employee age distribution.
+- Analyzed the relationship between salary and years at the company.
+- Examined average leaves taken by department.
+- Visualized employee performance ratings.
+- Added interactive slicers and filters.
+- Designed and formatted the HR dashboard.
+
+#### Deliverables
+- `HR_Analytics_Dashboard.pbix` – Interactive Power BI dashboard.
+
 
 ### Task 6: HR Metrics and Predictive Analytics
 (To be updated)
